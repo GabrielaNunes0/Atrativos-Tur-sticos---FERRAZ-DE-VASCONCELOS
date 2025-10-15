@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atrativos Turísticos - FERRAZ DE VASCONCELOS</title>
+    <style>
+        /* obs
+        IA utilizada: DeepSeek Chat
+        Auxílio na: sugestão de classes e efeitos hover
+        */
+        
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-bottom: 30px;
+            border-radius: 5px;
+        }
+        
+        h1 {
+            margin: 0;
+        }
+        
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        
+        .atrativo {
+            width: 30%;
+            min-width: 300px;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin-bottom: 20px;
+        }
+        
+        .atrativo:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .atrativo img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: opacity 0.3s;
+        }
+        
+        .atrativo img:hover {
+            opacity: 0.9;
+        }
+        
+        .atrativo-info {
+            padding: 15px;
+        }
+        
+        .atrativo h2 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        .referencia {
+            font-size: 12px;
+            color: #7f8c8d;
+            text-align: right;
+            padding: 5px 10px;
+            background-color: #ecf0f1;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .atrativo {
+                width: 45%;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .atrativo {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Atrativos Turísticos de Ferraz de Vasconcelos</h1>
+    </header>
+    
+    <div class="container">
+        <!-- Atrativo 1 -->
+        <div class="atrativo">
+            <img src="recanto_parque.jpeg" alt="Parque Ecológico" class="w3-hover-opacity">
+            <div class="atrativo-info">
+                <h2>Parque Ecológico</h2>
+                <p>Área verde com trilhas, lagos e espaço para atividades ao ar livre, perfeito para contato com a natureza.</p>
+            </div>
+            <div class="referencia">
+                Foto: Prefeitura de Ferraz de Vasconcelos
+            </div>
+        </div>
+        
+        <!-- Atrativo 2 -->
+        <div class="atrativo">
+            <img src="igreja_matriz.jpg" alt="Igreja Matriz" class="w3-hover-opacity">
+            <div class="atrativo-info">
+                <h2>Igreja Matriz</h2>
+                <p>Construção histórica que representa a tradição religiosa da cidade, com arquitetura colonial preservada.</p>
+            </div>
+            <div class="referencia">
+                Foto: Acervo Municipal
+            </div>
+        </div>
+        
+        <!-- Atrativo 3 -->
+        <div class="atrativo">
+            <img src="festa_uva.jpg" alt="Festa Da Uva" class="w3-hover-opacity">
+            <div class="atrativo-info">
+                <h2>Festa Da Uva</h2>
+                <p>Evento cultural anual que reúne cantores, representantes locais e povoado.</p>
+            </div>
+            <div class="referencia">
+                Foto: Secretaria de Cultura
+            </div>
+        </div>
+        
+        <!-- Atrativo 4 -->
+        <div class="atrativo">
+            <img src="centro_cultura.jpg" alt="Centro Cultural" class="w3-hover-opacity">
+            <div class="atrativo-info">
+                <h2>Centro Cultural</h2>
+                <p>Espaço que abriga exposições, apresentações teatrais e oficinas culturais para toda a comunidade.</p>
+            </div>
+            <div class="referencia">
+                Foto: Portal da Cidade
+            </div>
+        </div>
+        
+        <!-- Atrativo 5 -->
+        <div class="atrativo">
+            <img src="castelo_museu.webp" alt="Museu Das Favelas" class="w3-hover-opacity">
+            <div class="atrativo-info">
+                <h2>Museu Das Favelas</h2>
+                <p>  Dentro do antigo Castelo de Ferraz, a exposição Favela é Giro celebra as favelas brasileiras, revelando suas complexidades, belezas e desafios.</p>
+            </div>
+            <div class="referencia">
+                Foto: Arquivo Público
+            </div>
+        </div>
+        
+        <!-- Atrativo 6 -->
+        <div class="atrativo">
+            <img src="praca_central.jpeg" alt="Praça Central" class="w3-hover-opacity">
+            <div class="atrativo-info">
+                <h2>Praça Central</h2>
+                <p>Principal ponto de encontro da cidade.</p>
+            </div>
+            <div class="referencia">
+                Foto: Turismo Ferraz
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2023 Atrativos Turísticos de Ferraz de Vasconcelos - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
